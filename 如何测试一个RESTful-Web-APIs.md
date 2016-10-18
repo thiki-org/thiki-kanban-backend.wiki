@@ -60,7 +60,7 @@ response:
 这段配置还能够看懂吧？没错，我们不需要动它，就这样就够了。那我们要修改的是什么？是`DatabaseConfig.java`中的`dataSource()`,它配置的是`mysql`，如下：
 
 ```java
- 	@Bean
+   @Bean
    public DataSource dataSource() {
         DriverManagerDataSource mysql = new DriverManagerDataSource();
         mysql.setDriverClassName(driver);
